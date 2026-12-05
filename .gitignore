@@ -10,3 +10,4 @@ __pycache__/
 /build/
 *.dbg
 *.lst
+.clice/
