@@ -5,4 +5,5 @@ BreakBeforeBraces: Attach
 AllowShortFunctionsOnASingleLine: None
 AllowShortIfStatementsOnASingleLine: Never
 IndentCaseLabels: false
-SortIncludes: false
+SortIncludes: 
+  Enabled: false
